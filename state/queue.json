@@ -16,6 +16,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094021-09f1dc",
+    "key": "stories/20261204094021-09f1dc-n01-pirulito-lira.jpg",
+    "name": "n01-pirulito-lira.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-901e66@20261128121520",
     "key": "stories/20261102114416-901e66-79-vodka-orloff.jpg",
     "name": "79-vodka-orloff.jpg",
@@ -28,6 +36,14 @@
     "key": "stories/20261102114416-954fbb-80-chiclete-plutonita.jpg",
     "name": "80-chiclete-plutonita.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094021-e03e06",
+    "key": "stories/20261204094021-e03e06-n02-sardinha-coqueiro.jpg",
+    "name": "n02-sardinha-coqueiro.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -48,10 +64,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094021-bdbc33",
+    "key": "stories/20261204094021-bdbc33-n03-pirulito-arvore-natal.jpg",
+    "name": "n03-pirulito-arvore-natal.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-b79fe4@20261128131528",
     "key": "stories/20261102114416-b79fe4-83-spaten.jpg",
     "name": "83-spaten.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094021-e5203e",
+    "key": "stories/20261204094021-e5203e-n04-amarula.jpg",
+    "name": "n04-amarula.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -72,6 +104,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094021-d55224",
+    "key": "stories/20261204094021-d55224-n05-pirulito-kantada.jpg",
+    "name": "n05-pirulito-kantada.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-693633@20261128140515",
     "key": "stories/20261102114416-693633-86-vitarella-cream-cracker.jpg",
     "name": "86-vitarella-cream-cracker.jpg",
@@ -84,6 +124,14 @@
     "key": "stories/20261102114416-6af013-87-antarctica-12-latas-473.jpg",
     "name": "87-antarctica-12-latas-473.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094021-b835b4",
+    "key": "stories/20261204094021-b835b4-n06-sbp-inseticida.jpg",
+    "name": "n06-sbp-inseticida.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -104,10 +152,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094021-d372da",
+    "key": "stories/20261204094021-d372da-n07-molecao.jpg",
+    "name": "n07-molecao.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-274925@20261128150524",
     "key": "stories/20261102114416-274925-01-chivas-regal-12.jpg",
     "name": "01-chivas-regal-12.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094021-1c809d",
+    "key": "stories/20261204094021-1c809d-n08-kitut.jpg",
+    "name": "n08-kitut.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -128,6 +192,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094021-56dd49",
+    "key": "stories/20261204094021-56dd49-n09-deliquita.jpg",
+    "name": "n09-deliquita.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-6002b8@20261128155016",
     "key": "stories/20261102114416-6002b8-04-leite-ninho-forti.jpg",
     "name": "04-leite-ninho-forti.jpg",
@@ -140,6 +212,14 @@
     "key": "stories/20261102114416-e01733-05-absolut-vodka.jpg",
     "name": "05-absolut-vodka.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094021-d2c87a",
+    "key": "stories/20261204094021-d2c87a-n10-snickers.jpg",
+    "name": "n10-snickers.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -160,10 +240,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-8f9300",
+    "key": "stories/20261204094518-8f9300-n11-ballantines.jpg",
+    "name": "n11-ballantines.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-0ce89a@20261128165019",
     "key": "stories/20261102114416-0ce89a-08-cachaca-matuta.jpg",
     "name": "08-cachaca-matuta.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-34b8cf",
+    "key": "stories/20261204094518-34b8cf-n12-cafe-nordestino.jpg",
+    "name": "n12-cafe-nordestino.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -184,6 +280,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-bfd840",
+    "key": "stories/20261204094518-bfd840-n13-biscoito-treloso.jpg",
+    "name": "n13-biscoito-treloso.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-f4bdcf@20261128173517",
     "key": "stories/20261102114416-f4bdcf-11-skol-12-latas.jpg",
     "name": "11-skol-12-latas.jpg",
@@ -196,6 +300,14 @@
     "key": "stories/20261102114416-09ca3a-12-rum-montilla.jpg",
     "name": "12-rum-montilla.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-511aa7",
+    "key": "stories/20261204094518-511aa7-n14-fini-sabores.jpg",
+    "name": "n14-fini-sabores.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -216,10 +328,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-cf82d9",
+    "key": "stories/20261204094518-cf82d9-n15-urca-lava-roupas.jpg",
+    "name": "n15-urca-lava-roupas.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-828be7@20261128183517",
     "key": "stories/20261102114416-828be7-15-colgate-triple-accion.jpg",
     "name": "15-colgate-triple-accion.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-54fed5",
+    "key": "stories/20261204094518-54fed5-n16-docile-azedinhos.jpg",
+    "name": "n16-docile-azedinhos.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -240,6 +368,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-8883eb",
+    "key": "stories/20261204094518-8883eb-n17-italakinho.jpg",
+    "name": "n17-italakinho.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-beda18@20261128192021",
     "key": "stories/20261102114416-beda18-18-prestigio.jpg",
     "name": "18-prestigio.jpg",
@@ -252,6 +388,14 @@
     "key": "stories/20261102114416-3f3d2f-19-mel-borges.jpg",
     "name": "19-mel-borges.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-8a9165",
+    "key": "stories/20261204094518-8a9165-n18-docile-canudinho.jpg",
+    "name": "n18-docile-canudinho.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -272,10 +416,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-f11dc1",
+    "key": "stories/20261204094518-f11dc1-n19-dreher.jpg",
+    "name": "n19-dreher.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-f1a512@20261203081521",
     "key": "stories/20261102114416-f1a512-22-bob-pinga.jpg",
     "name": "22-bob-pinga.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-f595dd",
+    "key": "stories/20261204094518-f595dd-n20-pirulito-lovepop.jpg",
+    "name": "n20-pirulito-lovepop.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -296,6 +456,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-94e3f8",
+    "key": "stories/20261204094518-94e3f8-n21-italac-creme-de-leite.jpg",
+    "name": "n21-italac-creme-de-leite.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-1900fd@20261203090030",
     "key": "stories/20261102114416-1900fd-25-kitkat.jpg",
     "name": "25-kitkat.jpg",
@@ -308,6 +476,14 @@
     "key": "stories/20261102114416-9655ac-26-antarctica-subzero.jpg",
     "name": "26-antarctica-subzero.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-d9ad2c",
+    "key": "stories/20261204094518-d9ad2c-n22-nestle-especialidades.jpg",
+    "name": "n22-nestle-especialidades.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -328,10 +504,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-cce299",
+    "key": "stories/20261204094518-cce299-n23-flopito-florestal.jpg",
+    "name": "n23-flopito-florestal.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-dfd92d@20261203100042",
     "key": "stories/20261102114416-dfd92d-29-corona-long-neck.jpg",
     "name": "29-corona-long-neck.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-1f0c1d",
+    "key": "stories/20261204094518-1f0c1d-n24-marshmallow-docile.jpg",
+    "name": "n24-marshmallow-docile.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -352,6 +544,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-e307e5",
+    "key": "stories/20261204094518-e307e5-n25-vinho-pergola.jpg",
+    "name": "n25-vinho-pergola.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-7fc690@20261203104518",
     "key": "stories/20261102114416-7fc690-32-chokito.jpg",
     "name": "32-chokito.jpg",
@@ -364,6 +564,14 @@
     "key": "stories/20261102114416-0aa4bf-33-vinho-quinta-do-morgado.jpg",
     "name": "33-vinho-quinta-do-morgado.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-afb37f",
+    "key": "stories/20261204094518-afb37f-n26-italac-leite-condensado.jpg",
+    "name": "n26-italac-leite-condensado.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -384,10 +592,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-38f6be",
+    "key": "stories/20261204094518-38f6be-n27-sabao-ala.jpg",
+    "name": "n27-sabao-ala.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-d11e1e@20261203115032",
     "key": "stories/20261102114416-d11e1e-36-batida-mista-maromba.jpg",
     "name": "36-batida-mista-maromba.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-6c9de6",
+    "key": "stories/20261204094518-6c9de6-n28-max-mallows.jpg",
+    "name": "n28-max-mallows.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -408,6 +632,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-fed07c",
+    "key": "stories/20261204094518-fed07c-n29-mentos.jpg",
+    "name": "n29-mentos.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-18316a@20261203123520",
     "key": "stories/20261102114416-18316a-39-mucilon-arroz-aveia.jpg",
     "name": "39-mucilon-arroz-aveia.jpg",
@@ -420,6 +652,14 @@
     "key": "stories/20261102114416-ca4ec6-40-chiclete-blong.jpg",
     "name": "40-chiclete-blong.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-739ce9",
+    "key": "stories/20261204094518-739ce9-n30-minty.jpg",
+    "name": "n30-minty.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -440,10 +680,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-c3dca2",
+    "key": "stories/20261204094518-c3dca2-n31-torrakitos.jpg",
+    "name": "n31-torrakitos.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-4fc2de@20261203133519",
     "key": "stories/20261102114416-4fc2de-43-brahma-chopp.jpg",
     "name": "43-brahma-chopp.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-299ee6",
+    "key": "stories/20261204094518-299ee6-n32-bigbig-monstros.jpg",
+    "name": "n32-bigbig-monstros.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -464,6 +720,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-b1dffa",
+    "key": "stories/20261204094518-b1dffa-n33-fogo-paulista.jpg",
+    "name": "n33-fogo-paulista.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-cc6203@20261203142021",
     "key": "stories/20261102114416-cc6203-46-busca-brisa.jpg",
     "name": "46-busca-brisa.jpg",
@@ -476,6 +740,14 @@
     "key": "stories/20261102114416-f3b8ea-47-nescau.jpg",
     "name": "47-nescau.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-a22662",
+    "key": "stories/20261204094518-a22662-n34-cliss.jpg",
+    "name": "n34-cliss.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -496,10 +768,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-988744",
+    "key": "stories/20261204094518-988744-n35-leite-tguinho.jpg",
+    "name": "n35-leite-tguinho.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-56a1a6@20261203152018",
     "key": "stories/20261102114416-56a1a6-50-whisky-combo-maromba.jpg",
     "name": "50-whisky-combo-maromba.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-25a602",
+    "key": "stories/20261204094518-25a602-n36-mix-doce-amendoim.jpg",
+    "name": "n36-mix-doce-amendoim.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -520,6 +808,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-e2e1cb",
+    "key": "stories/20261204094518-e2e1cb-n37-sabonete-even.jpg",
+    "name": "n37-sabonete-even.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-564cc1@20261203160517",
     "key": "stories/20261102114416-564cc1-53-cafe-aurora.jpg",
     "name": "53-cafe-aurora.jpg",
@@ -532,6 +828,14 @@
     "key": "stories/20261102114416-0027be-54-lollo.jpg",
     "name": "54-lollo.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-03c50a",
+    "key": "stories/20261204094518-03c50a-n38-halls.jpg",
+    "name": "n38-halls.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -552,10 +856,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-1665cf",
+    "key": "stories/20261204094518-1665cf-n39-freegells-azedinho.jpg",
+    "name": "n39-freegells-azedinho.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-157c1d@20261203170517",
     "key": "stories/20261102114416-157c1d-57-cachaca-rainha.jpg",
     "name": "57-cachaca-rainha.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-0b60ef",
+    "key": "stories/20261204094518-0b60ef-n40-suk-uki.jpg",
+    "name": "n40-suk-uki.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -576,6 +896,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-f50ca9",
+    "key": "stories/20261204094518-f50ca9-n41-vinho-galiotto.jpg",
+    "name": "n41-vinho-galiotto.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-b6b669@20261203175022",
     "key": "stories/20261102114416-b6b669-60-chiclete-festival.jpg",
     "name": "60-chiclete-festival.jpg",
@@ -588,6 +916,14 @@
     "key": "stories/20261102114416-c3fff9-61-isqueiro-bic-maxi.jpg",
     "name": "61-isqueiro-bic-maxi.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-4151b1",
+    "key": "stories/20261204094518-4151b1-n42-freegells-choc.jpg",
+    "name": "n42-freegells-choc.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -608,10 +944,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-3daed9",
+    "key": "stories/20261204094518-3daed9-n43-tortuguita-chicle.jpg",
+    "name": "n43-tortuguita-chicle.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-7495c3@20261203185016",
     "key": "stories/20261102114416-7495c3-64-cachaca-pitu.jpg",
     "name": "64-cachaca-pitu.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-8bf4ae",
+    "key": "stories/20261204094518-8bf4ae-n44-vitamassa-amanteigado.jpg",
+    "name": "n44-vitamassa-amanteigado.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -632,6 +984,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-fbd3f7",
+    "key": "stories/20261204094518-fbd3f7-n45-docile-pulseira-magica.jpg",
+    "name": "n45-docile-pulseira-magica.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-0c52aa@20261203193517",
     "key": "stories/20261102114416-0c52aa-67-redbull.jpg",
     "name": "67-redbull.jpg",
@@ -644,6 +1004,14 @@
     "key": "stories/20261102114416-e4a457-68-cafe-sao-braz.jpg",
     "name": "68-cafe-sao-braz.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-6174db",
+    "key": "stories/20261204094518-6174db-n46-downy.jpg",
+    "name": "n46-downy.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -664,10 +1032,26 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-19e54c",
+    "key": "stories/20261204094518-19e54c-n47-docigoma-abobora.jpg",
+    "name": "n47-docigoma-abobora.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-144829@20261204083519",
     "key": "stories/20261102114416-144829-71-old-parr-12.jpg",
     "name": "71-old-parr-12.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-6ea7d7",
+    "key": "stories/20261204094518-6ea7d7-n48-gin-invictus.jpg",
+    "name": "n48-gin-invictus.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   },
@@ -688,6 +1072,14 @@
     "last_error": ""
   },
   {
+    "id": "20261204094518-b9f5c2",
+    "key": "stories/20261204094518-b9f5c2-n49-neopop-dance.jpg",
+    "name": "n49-neopop-dance.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
     "id": "20261102114416-4296bd@20261204092017",
     "key": "stories/20261102114416-4296bd-74-white-horse.jpg",
     "name": "74-white-horse.jpg",
@@ -704,409 +1096,9 @@
     "last_error": ""
   },
   {
-    "id": "20261204094021-09f1dc",
-    "key": "stories/20261204094021-09f1dc-n01-pirulito-lira.jpg",
-    "name": "n01-pirulito-lira.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-e03e06",
-    "key": "stories/20261204094021-e03e06-n02-sardinha-coqueiro.jpg",
-    "name": "n02-sardinha-coqueiro.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-bdbc33",
-    "key": "stories/20261204094021-bdbc33-n03-pirulito-arvore-natal.jpg",
-    "name": "n03-pirulito-arvore-natal.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-e5203e",
-    "key": "stories/20261204094021-e5203e-n04-amarula.jpg",
-    "name": "n04-amarula.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-d55224",
-    "key": "stories/20261204094021-d55224-n05-pirulito-kantada.jpg",
-    "name": "n05-pirulito-kantada.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-b835b4",
-    "key": "stories/20261204094021-b835b4-n06-sbp-inseticida.jpg",
-    "name": "n06-sbp-inseticida.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-d372da",
-    "key": "stories/20261204094021-d372da-n07-molecao.jpg",
-    "name": "n07-molecao.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-1c809d",
-    "key": "stories/20261204094021-1c809d-n08-kitut.jpg",
-    "name": "n08-kitut.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-56dd49",
-    "key": "stories/20261204094021-56dd49-n09-deliquita.jpg",
-    "name": "n09-deliquita.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094021-d2c87a",
-    "key": "stories/20261204094021-d2c87a-n10-snickers.jpg",
-    "name": "n10-snickers.jpg",
-    "added_at": "2026-12-04T09:40:21.779255-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-8f9300",
-    "key": "stories/20261204094518-8f9300-n11-ballantines.jpg",
-    "name": "n11-ballantines.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-34b8cf",
-    "key": "stories/20261204094518-34b8cf-n12-cafe-nordestino.jpg",
-    "name": "n12-cafe-nordestino.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-bfd840",
-    "key": "stories/20261204094518-bfd840-n13-biscoito-treloso.jpg",
-    "name": "n13-biscoito-treloso.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-511aa7",
-    "key": "stories/20261204094518-511aa7-n14-fini-sabores.jpg",
-    "name": "n14-fini-sabores.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-cf82d9",
-    "key": "stories/20261204094518-cf82d9-n15-urca-lava-roupas.jpg",
-    "name": "n15-urca-lava-roupas.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-54fed5",
-    "key": "stories/20261204094518-54fed5-n16-docile-azedinhos.jpg",
-    "name": "n16-docile-azedinhos.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-8883eb",
-    "key": "stories/20261204094518-8883eb-n17-italakinho.jpg",
-    "name": "n17-italakinho.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-8a9165",
-    "key": "stories/20261204094518-8a9165-n18-docile-canudinho.jpg",
-    "name": "n18-docile-canudinho.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-f11dc1",
-    "key": "stories/20261204094518-f11dc1-n19-dreher.jpg",
-    "name": "n19-dreher.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-f595dd",
-    "key": "stories/20261204094518-f595dd-n20-pirulito-lovepop.jpg",
-    "name": "n20-pirulito-lovepop.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-94e3f8",
-    "key": "stories/20261204094518-94e3f8-n21-italac-creme-de-leite.jpg",
-    "name": "n21-italac-creme-de-leite.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-d9ad2c",
-    "key": "stories/20261204094518-d9ad2c-n22-nestle-especialidades.jpg",
-    "name": "n22-nestle-especialidades.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-cce299",
-    "key": "stories/20261204094518-cce299-n23-flopito-florestal.jpg",
-    "name": "n23-flopito-florestal.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-1f0c1d",
-    "key": "stories/20261204094518-1f0c1d-n24-marshmallow-docile.jpg",
-    "name": "n24-marshmallow-docile.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-e307e5",
-    "key": "stories/20261204094518-e307e5-n25-vinho-pergola.jpg",
-    "name": "n25-vinho-pergola.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-afb37f",
-    "key": "stories/20261204094518-afb37f-n26-italac-leite-condensado.jpg",
-    "name": "n26-italac-leite-condensado.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-38f6be",
-    "key": "stories/20261204094518-38f6be-n27-sabao-ala.jpg",
-    "name": "n27-sabao-ala.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-6c9de6",
-    "key": "stories/20261204094518-6c9de6-n28-max-mallows.jpg",
-    "name": "n28-max-mallows.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-fed07c",
-    "key": "stories/20261204094518-fed07c-n29-mentos.jpg",
-    "name": "n29-mentos.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-739ce9",
-    "key": "stories/20261204094518-739ce9-n30-minty.jpg",
-    "name": "n30-minty.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-c3dca2",
-    "key": "stories/20261204094518-c3dca2-n31-torrakitos.jpg",
-    "name": "n31-torrakitos.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-299ee6",
-    "key": "stories/20261204094518-299ee6-n32-bigbig-monstros.jpg",
-    "name": "n32-bigbig-monstros.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-b1dffa",
-    "key": "stories/20261204094518-b1dffa-n33-fogo-paulista.jpg",
-    "name": "n33-fogo-paulista.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-a22662",
-    "key": "stories/20261204094518-a22662-n34-cliss.jpg",
-    "name": "n34-cliss.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-988744",
-    "key": "stories/20261204094518-988744-n35-leite-tguinho.jpg",
-    "name": "n35-leite-tguinho.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-25a602",
-    "key": "stories/20261204094518-25a602-n36-mix-doce-amendoim.jpg",
-    "name": "n36-mix-doce-amendoim.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-e2e1cb",
-    "key": "stories/20261204094518-e2e1cb-n37-sabonete-even.jpg",
-    "name": "n37-sabonete-even.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-03c50a",
-    "key": "stories/20261204094518-03c50a-n38-halls.jpg",
-    "name": "n38-halls.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-1665cf",
-    "key": "stories/20261204094518-1665cf-n39-freegells-azedinho.jpg",
-    "name": "n39-freegells-azedinho.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-0b60ef",
-    "key": "stories/20261204094518-0b60ef-n40-suk-uki.jpg",
-    "name": "n40-suk-uki.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-f50ca9",
-    "key": "stories/20261204094518-f50ca9-n41-vinho-galiotto.jpg",
-    "name": "n41-vinho-galiotto.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-4151b1",
-    "key": "stories/20261204094518-4151b1-n42-freegells-choc.jpg",
-    "name": "n42-freegells-choc.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-3daed9",
-    "key": "stories/20261204094518-3daed9-n43-tortuguita-chicle.jpg",
-    "name": "n43-tortuguita-chicle.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-8bf4ae",
-    "key": "stories/20261204094518-8bf4ae-n44-vitamassa-amanteigado.jpg",
-    "name": "n44-vitamassa-amanteigado.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-fbd3f7",
-    "key": "stories/20261204094518-fbd3f7-n45-docile-pulseira-magica.jpg",
-    "name": "n45-docile-pulseira-magica.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-6174db",
-    "key": "stories/20261204094518-6174db-n46-downy.jpg",
-    "name": "n46-downy.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-19e54c",
-    "key": "stories/20261204094518-19e54c-n47-docigoma-abobora.jpg",
-    "name": "n47-docigoma-abobora.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-6ea7d7",
-    "key": "stories/20261204094518-6ea7d7-n48-gin-invictus.jpg",
-    "name": "n48-gin-invictus.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-b9f5c2",
-    "key": "stories/20261204094518-b9f5c2-n49-neopop-dance.jpg",
-    "name": "n49-neopop-dance.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-6cf5bd",
     "key": "stories/20261204094518-6cf5bd-n50-rosquinhas-massas-nordeste.jpg",
     "name": "n50-rosquinhas-massas-nordeste.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
-    "id": "20261204094518-4f9e4f",
-    "key": "stories/20261204094518-4f9e4f-n51-bolinho-treloso.jpg",
-    "name": "n51-bolinho-treloso.jpg",
     "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
@@ -1116,6 +1108,14 @@
     "key": "stories/20261102114416-ec870c-76-bala-cafe.jpg",
     "name": "76-bala-cafe.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-4f9e4f",
+    "key": "stories/20261204094518-4f9e4f-n51-bolinho-treloso.jpg",
+    "name": "n51-bolinho-treloso.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   }
