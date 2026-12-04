@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-ec2ed8@20261128145029",
-    "key": "stories/20261102114416-ec2ed8-89-tanqueray.jpg",
-    "name": "89-tanqueray.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094021-d372da",
     "key": "stories/20261204094021-d372da-n07-molecao.jpg",
     "name": "n07-molecao.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-8d9423@20261204142521",
     "key": "stories/20261102114416-8d9423-88-garoto-caixa-sortida.jpg",
     "name": "88-garoto-caixa-sortida.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-ec2ed8@20261204144030",
+    "key": "stories/20261102114416-ec2ed8-89-tanqueray.jpg",
+    "name": "89-tanqueray.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
