@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-811058@20261128163517",
-    "key": "stories/20261102114416-811058-07-antarctica-12-latas.jpg",
-    "name": "07-antarctica-12-latas.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-8f9300",
     "key": "stories/20261204094518-8f9300-n11-ballantines.jpg",
     "name": "n11-ballantines.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-02046d@20261204171028",
     "key": "stories/20261102114416-02046d-06-wafer-vitamassa-sortidos.jpg",
     "name": "06-wafer-vitamassa-sortidos.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-811058@20261204172518",
+    "key": "stories/20261102114416-811058-07-antarctica-12-latas.jpg",
+    "name": "07-antarctica-12-latas.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
