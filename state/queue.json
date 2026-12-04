@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-6af013@20261128142019",
-    "key": "stories/20261102114416-6af013-87-antarctica-12-latas-473.jpg",
-    "name": "87-antarctica-12-latas-473.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094021-b835b4",
     "key": "stories/20261204094021-b835b4-n06-sbp-inseticida.jpg",
     "name": "n06-sbp-inseticida.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-693633@20261204134021",
     "key": "stories/20261102114416-693633-86-vitarella-cream-cracker.jpg",
     "name": "86-vitarella-cream-cracker.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-6af013@20261204135519",
+    "key": "stories/20261102114416-6af013-87-antarctica-12-latas-473.jpg",
+    "name": "87-antarctica-12-latas-473.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
