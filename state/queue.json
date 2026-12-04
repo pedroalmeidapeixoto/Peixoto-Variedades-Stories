@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-09ca3a@20261128175018",
-    "key": "stories/20261102114416-09ca3a-12-rum-montilla.jpg",
-    "name": "12-rum-montilla.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-511aa7",
     "key": "stories/20261204094518-511aa7-n14-fini-sabores.jpg",
     "name": "n14-fini-sabores.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-f4bdcf@20261204190025",
     "key": "stories/20261102114416-f4bdcf-11-skol-12-latas.jpg",
     "name": "11-skol-12-latas.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-09ca3a@20261204191517",
+    "key": "stories/20261102114416-09ca3a-12-rum-montilla.jpg",
+    "name": "12-rum-montilla.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
