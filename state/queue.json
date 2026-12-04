@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-603df4@20261128172022",
-    "key": "stories/20261102114416-603df4-10-johnnie-walker-red-label.jpg",
-    "name": "10-johnnie-walker-red-label.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-bfd840",
     "key": "stories/20261204094518-bfd840-n13-biscoito-treloso.jpg",
     "name": "n13-biscoito-treloso.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-2c1cfc@20261204181521",
     "key": "stories/20261102114416-2c1cfc-09-dove-sabonete.jpg",
     "name": "09-dove-sabonete.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-603df4@20261204183024",
+    "key": "stories/20261102114416-603df4-10-johnnie-walker-red-label.jpg",
+    "name": "10-johnnie-walker-red-label.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
