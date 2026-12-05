@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261204094518-fed07c",
-    "key": "stories/20261204094518-fed07c-n29-mentos.jpg",
-    "name": "n29-mentos.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261102114416-18316a@20261203123520",
     "key": "stories/20261102114416-18316a-39-mucilon-arroz-aveia.jpg",
     "name": "39-mucilon-arroz-aveia.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261102114416-f7f0a6-38-vodka-smirnoff.jpg",
     "name": "38-vodka-smirnoff.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-fed07c@20261205174518",
+    "key": "stories/20261204094518-fed07c-n29-mentos.jpg",
+    "name": "n29-mentos.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   }
