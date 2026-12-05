@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-b01b23@20261203112021",
-    "key": "stories/20261102114416-b01b23-34-michelob-ultra.jpg",
-    "name": "34-michelob-ultra.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261102114416-7dbedc@20261203113519",
     "key": "stories/20261102114416-7dbedc-35-chiclete-terror-zone.jpg",
     "name": "35-chiclete-terror-zone.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261204094518-afb37f-n26-italac-leite-condensado.jpg",
     "name": "n26-italac-leite-condensado.jpg",
     "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-b01b23@20261205160020",
+    "key": "stories/20261102114416-b01b23-34-michelob-ultra.jpg",
+    "name": "34-michelob-ultra.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
   }
