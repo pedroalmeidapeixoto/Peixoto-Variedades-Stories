@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-034b61@20261203182018",
-    "key": "stories/20261102114416-034b61-62-rum-capitao-cortez.jpg",
-    "name": "62-rum-capitao-cortez.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261102114416-b6ac7b@20261203183517",
     "key": "stories/20261102114416-b6ac7b-63-heineken-24.jpg",
     "name": "63-heineken-24.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261204094518-4151b1-n42-freegells-choc.jpg",
     "name": "n42-freegells-choc.jpg",
     "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261102114416-034b61@20261207150022",
+    "key": "stories/20261102114416-034b61-62-rum-capitao-cortez.jpg",
+    "name": "62-rum-capitao-cortez.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 0,
     "last_error": ""
   }
