@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261204094518-6cf5bd",
-    "key": "stories/20261204094518-6cf5bd-n50-rosquinhas-massas-nordeste.jpg",
-    "name": "n50-rosquinhas-massas-nordeste.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261102114416-ec870c@20261204095019",
     "key": "stories/20261102114416-ec870c-76-bala-cafe.jpg",
     "name": "76-bala-cafe.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261102114416-9aa16c-75-leite-em-po-itambe.jpg",
     "name": "75-leite-em-po-itambe.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "20261204094518-6cf5bd@20261208083020",
+    "key": "stories/20261204094518-6cf5bd-n50-rosquinhas-massas-nordeste.jpg",
+    "name": "n50-rosquinhas-massas-nordeste.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
     "attempts": 0,
     "last_error": ""
   }
