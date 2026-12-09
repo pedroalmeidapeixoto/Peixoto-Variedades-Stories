@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-f3b8ea@20261207090029",
-    "key": "stories/20261102114416-f3b8ea-47-nescau.jpg",
-    "name": "47-nescau.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-a22662@20261207091520",
     "key": "stories/20261204094518-a22662-n34-cliss.jpg",
     "name": "n34-cliss.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-cc6203@20261207084518",
     "key": "stories/20261102114416-cc6203-46-busca-brisa.jpg",
     "name": "46-busca-brisa.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 1,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-f3b8ea@20261207090029",
+    "key": "stories/20261102114416-f3b8ea-47-nescau.jpg",
+    "name": "47-nescau.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 1,
     "last_error": "HTTP 400: API access blocked."
