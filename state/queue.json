@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-dccecd@20261205171516",
-    "key": "stories/20261102114416-dccecd-37-itaipava-latao.jpg",
-    "name": "37-itaipava-latao.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261102114416-f7f0a6@20261205173019",
     "key": "stories/20261102114416-f7f0a6-38-vodka-smirnoff.jpg",
     "name": "38-vodka-smirnoff.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261204094518-6c9de6-n28-max-mallows.jpg",
     "name": "n28-max-mallows.jpg",
     "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 1,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-dccecd@20261205171516",
+    "key": "stories/20261102114416-dccecd-37-itaipava-latao.jpg",
+    "name": "37-itaipava-latao.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 1,
     "last_error": "HTTP 400: API access blocked."
   }
