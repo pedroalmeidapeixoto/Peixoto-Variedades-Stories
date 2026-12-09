@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-9aa16c@20261208081519",
-    "key": "stories/20261102114416-9aa16c-75-leite-em-po-itambe.jpg",
-    "name": "75-leite-em-po-itambe.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-6cf5bd@20261208083020",
     "key": "stories/20261204094518-6cf5bd-n50-rosquinhas-massas-nordeste.jpg",
     "name": "n50-rosquinhas-massas-nordeste.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-4296bd@20261208080031",
     "key": "stories/20261102114416-4296bd-74-white-horse.jpg",
     "name": "74-white-horse.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 1,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-9aa16c@20261208081519",
+    "key": "stories/20261102114416-9aa16c-75-leite-em-po-itambe.jpg",
+    "name": "75-leite-em-po-itambe.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 1,
     "last_error": "HTTP 400: API access blocked."
