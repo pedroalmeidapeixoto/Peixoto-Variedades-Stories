@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-c6c300@20261207165020",
-    "key": "stories/20261102114416-c6c300-66-batida-mista-rosa.jpg",
-    "name": "66-batida-mista-rosa.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-fbd3f7@20261207170523",
     "key": "stories/20261204094518-fbd3f7-n45-docile-pulseira-magica.jpg",
     "name": "n45-docile-pulseira-magica.jpg",
@@ -1115,6 +1107,14 @@
     "id": "20261102114416-fe6555@20261207163356",
     "key": "stories/20261102114416-fe6555-65-trident.jpg",
     "name": "65-trident.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 1,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-c6c300@20261207165020",
+    "key": "stories/20261102114416-c6c300-66-batida-mista-rosa.jpg",
+    "name": "66-batida-mista-rosa.jpg",
     "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 1,
     "last_error": "HTTP 400: API access blocked."
