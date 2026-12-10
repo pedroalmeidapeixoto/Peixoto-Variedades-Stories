@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-b79fe4@20261208113024",
-    "key": "stories/20261102114416-b79fe4-83-spaten.jpg",
-    "name": "83-spaten.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 1,
-    "last_error": "HTTP 400: API access blocked."
-  },
-  {
     "id": "20261204094021-e5203e@20261208114518",
     "key": "stories/20261204094021-e5203e-n04-amarula.jpg",
     "name": "n04-amarula.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261204094021-bdbc33-n03-pirulito-arvore-natal.jpg",
     "name": "n03-pirulito-arvore-natal.jpg",
     "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 2,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-b79fe4@20261208113024",
+    "key": "stories/20261102114416-b79fe4-83-spaten.jpg",
+    "name": "83-spaten.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 2,
     "last_error": "HTTP 400: API access blocked."
   }
