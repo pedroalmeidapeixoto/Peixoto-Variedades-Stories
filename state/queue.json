@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261102114416-f1a512@20261209103521",
-    "key": "stories/20261102114416-f1a512-22-bob-pinga.jpg",
-    "name": "22-bob-pinga.jpg",
-    "added_at": "2026-11-02T11:44:16.590793-03:00",
-    "attempts": 0,
-    "last_error": ""
-  },
-  {
     "id": "20261204094518-f595dd@20261209105018",
     "key": "stories/20261204094518-f595dd-n20-pirulito-lovepop.jpg",
     "name": "n20-pirulito-lovepop.jpg",
@@ -1116,6 +1108,14 @@
     "key": "stories/20261204094518-f11dc1-n19-dreher.jpg",
     "name": "n19-dreher.jpg",
     "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 1,
+    "last_error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-f1a512@20261209103521",
+    "key": "stories/20261102114416-f1a512-22-bob-pinga.jpg",
+    "name": "22-bob-pinga.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
     "attempts": 1,
     "last_error": "HTTP 400: API access blocked."
   }
