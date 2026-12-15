@@ -97,5 +97,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094518-38f6be@20261205163036",
+    "key": "stories/20261204094518-38f6be-n27-sabao-ala.jpg",
+    "name": "n27-sabao-ala.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
