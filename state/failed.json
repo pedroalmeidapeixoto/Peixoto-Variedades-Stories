@@ -763,5 +763,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094021-bdbc33@20261208111521",
+    "key": "stories/20261204094021-bdbc33-n03-pirulito-arvore-natal.jpg",
+    "name": "n03-pirulito-arvore-natal.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
