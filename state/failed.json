@@ -106,5 +106,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-d11e1e@20261205164519",
+    "key": "stories/20261102114416-d11e1e-36-batida-mista-maromba.jpg",
+    "name": "36-batida-mista-maromba.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
