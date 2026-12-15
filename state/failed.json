@@ -115,5 +115,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094518-6c9de6@20261205170025",
+    "key": "stories/20261204094518-6c9de6-n28-max-mallows.jpg",
+    "name": "n28-max-mallows.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
