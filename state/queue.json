@@ -1,13 +1,5 @@
 [
   {
-    "id": "20261204094518-03c50a@20261207120024",
-    "key": "stories/20261204094518-03c50a-n38-halls.jpg",
-    "name": "n38-halls.jpg",
-    "added_at": "2026-12-04T09:45:18.718451-03:00",
-    "attempts": 5,
-    "last_error": "HTTP 400: API access blocked."
-  },
-  {
     "id": "20261102114416-46a53f@20261207121518",
     "key": "stories/20261102114416-46a53f-55-passport-scotch.jpg",
     "name": "55-passport-scotch.jpg",
