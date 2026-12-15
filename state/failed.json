@@ -214,5 +214,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094518-299ee6@20261205195027",
+    "key": "stories/20261204094518-299ee6-n32-bigbig-monstros.jpg",
+    "name": "n32-bigbig-monstros.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
