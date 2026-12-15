@@ -241,5 +241,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094518-b1dffa@20261207083023",
+    "key": "stories/20261204094518-b1dffa-n33-fogo-paulista.jpg",
+    "name": "n33-fogo-paulista.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
