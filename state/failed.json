@@ -736,5 +736,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094021-e03e06@20261208103019",
+    "key": "stories/20261204094021-e03e06-n02-sardinha-coqueiro.jpg",
+    "name": "n02-sardinha-coqueiro.jpg",
+    "added_at": "2026-12-04T09:40:21.779255-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
