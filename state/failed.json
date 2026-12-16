@@ -1150,5 +1150,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261102114416-b4a8d5@20261209100521",
+    "key": "stories/20261102114416-b4a8d5-21-chocolate-baton.jpg",
+    "name": "21-chocolate-baton.jpg",
+    "added_at": "2026-11-02T11:44:16.590793-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
