@@ -1060,5 +1060,14 @@
     "attempts": 6,
     "last_error": "HTTP 400: API access blocked.",
     "error": "HTTP 400: API access blocked."
+  },
+  {
+    "id": "20261204094518-cf82d9@20261208194019",
+    "key": "stories/20261204094518-cf82d9-n15-urca-lava-roupas.jpg",
+    "name": "n15-urca-lava-roupas.jpg",
+    "added_at": "2026-12-04T09:45:18.718451-03:00",
+    "attempts": 6,
+    "last_error": "HTTP 400: API access blocked.",
+    "error": "HTTP 400: API access blocked."
   }
 ]
